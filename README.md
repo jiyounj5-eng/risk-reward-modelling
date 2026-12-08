@@ -145,3 +145,34 @@ Rather than claiming an optimal combat strategy, the project highlights the impo
 
 *This is an independent research project and is not affiliated with Riot Games.*
 A quantitative investigation of risk-reward asymmetry, opportunity cost and decision-making under uncertainty in high-Elo League of Legends.
+
+
+---
+
+## Research Visualisations
+
+### 1. Win Probability Model Calibration
+
+![Model Calibration](model_calibration.png)
+
+The calibration curve compares predicted win probabilities with observed winning frequencies, providing an assessment of the reliability of the logistic regression model.
+
+### 2. Risk-Reward Asymmetry
+
+![Risk Reward Asymmetry](risk_reward_asymmetry.png)
+
+The magnitude of average gains and losses varies across pre-fight win probability groups. Heavily favoured teams exhibit limited incremental upside relative to potential downside.
+
+### 3. Relative Value of Combat
+
+![Relative Fight Value](relative_fight_value.png)
+
+Matched comparisons between combat and non-combat periods suggest diminishing relative benefits from combat at higher pre-fight win probabilities.
+
+### 4. Robustness Analysis
+
+![Robustness Analysis](robustness_analysis.png)
+
+Same-match comparisons provide an additional robustness check. However, all confidence intervals include zero, indicating that the preliminary findings are sensitive to methodological choices and remain statistically inconclusive.
+
+The results should therefore be interpreted as exploratory evidence rather than a validated decision-making strategy.
