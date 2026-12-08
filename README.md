@@ -1,6 +1,6 @@
-# The Art of Not Fighting
+# Modelling Risk-Reward Asymmetry Under Uncertainty
 
-### A Quantitative Investigation of Risk, Reward and Decision-Making Under Uncertainty in League of Legends
+### An Empirical Study of Strategic Decision-Making in Competitive League of Legends
 
 ## Research Overview
 
