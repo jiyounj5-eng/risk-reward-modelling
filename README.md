@@ -131,6 +131,14 @@ A central lesson is that a favourable outcome does not necessarily imply a favou
 
 Future work would expand the dataset, improve combat detection, incorporate additional strategic variables and investigate alternative matching methodologies.
 
+## Reproducibility
+
+The repository includes the complete analysis notebook, Python dependencies, aggregate statistical results and research visualisations.
+
+The refactored notebook was executed using the original cached dataset. All five aggregate statistical output files reproduced the original results within numerical tolerance.
+
+Raw match data and API credentials are not included in the repository. Independent replication requires access to the Riot Games API, and newly collected samples may produce different results.
+
 ## Technologies
 
 Python · Pandas · NumPy · Scikit-learn · Matplotlib · Riot Games API · Google Colab
